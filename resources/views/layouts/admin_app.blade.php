@@ -48,7 +48,7 @@
     <!-- ======= Sidebar ======= -->
 
 
-    <main id="main" class="main">
+    <main id="main" class="main"> 
         @yield('main')
     </main><!-- End #main -->
 

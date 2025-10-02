@@ -7,13 +7,10 @@
 @import 'bootstrap/dist/css/bootstrap.min.css';
 @import './style.css';
 @import './priority-nav-scroller.css';
-@import './style_admin.css';
-/* Admins asset */
-/* @import '../asset_admin/css/style.css';
+/*@import './style_admin.css';
+
 @import '../asset_admin/vendor/apexcharts/apexcharts.css';
 @import '../asset_admin/vendor/bootstrap-icons/bootstrap-icons.css';
 @import '../asset_admin/vendor/boxicons/css';
 @import '../asset_admin/vendor/quill.snow.css';
 @import '../asset_admin/vendor/style.css'; */
-/* @import '../asset_admin/vendor/';
-@import '../asset_admin/vendor/'; */
